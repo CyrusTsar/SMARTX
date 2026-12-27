@@ -1,0 +1,2 @@
+C:\Users\whitb\OneDrive\Desktop\SMARTX-A2\smartx-a2.client\obj\Debug\smartx-a2.client.esproj.CoreCompileInputs.cache
+C:\Users\whitb\OneDrive\Documents\GitHub\Smart-X\smartx-a2.client\obj\Debug\smartx-a2.client.esproj.CoreCompileInputs.cache
