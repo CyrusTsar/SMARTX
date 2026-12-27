@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "smartx-a2.client\\smartx-a2.client.esproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "SMARTX-A2.Server\\SMARTX-A2.Server.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

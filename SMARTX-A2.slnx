@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="smartx-a2.client/smartx-a2.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="SMARTX-A2.Server/SMARTX-A2.Server.csproj" />
+</Solution>

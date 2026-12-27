@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "https://localhost:53108",
+"RedirectUrl": "",
+"LaunchCommand": "npm run dev",
+"WorkingDirectory": "C:\\Users\\whitb\\OneDrive\\Documents\\GitHub\\Smart-X\\SMARTX-A2.Server\\..\\smartx-a2.client",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}
